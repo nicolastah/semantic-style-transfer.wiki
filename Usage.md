@@ -40,17 +40,12 @@ python neural_style.py --semantic-transfer True \
  - The more acurate the segmentation masks are, the best the results are.
  - You might need to increase ```tv-weight``` to smooth transition between objects when using gradient capping.
  
- #### Note about ```erosion``` 
-  - Erosion / dilation can improve the results.
-  - It can be combined with Gradient capping.
-  - In current implementation, only erosion on all the guidance channels was implemented (cross-shaped structuring element, connectivity 1). More about erosion in [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865).
+#### Note about ```erosion``` 
+ - Erosion / dilation can improve the results.
+ - It can be combined with Gradient capping.
+ - In current implementation, only erosion on all the guidance channels was implemented (cross-shaped structuring element, connectivity 1). More about erosion in [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865).
   
-  #### Note about ```auto-tuning``` 
-   - Idea behind: each style should contribute equally
-   - Compute style weight using pixel ratio of associated region
+ #### Note about ```auto-tuning``` 
+- Idea behind: each style should contribute equally
+- Compute style weight using pixel ratio of associated region
  
-## Acknowledgements
-- Guided Gram Matrices is based on Gatys' paper [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865)
-- Our implementation is borrows heavily from [anishathalye/neural-style](https://github.com/anishathalye/neural-style)
-- Greats tips to obtain good results from [titu1994/Neural-Style-Transfer](https://github.com/titu1994/Neural-Style-Transfer)
-- Some formatting was borrowed from [jcjohnson/fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
