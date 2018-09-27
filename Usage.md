@@ -1,5 +1,3 @@
-In Pycharm parameters can be given to a script by clicking: ```Run```, ```Run...```,  ```Edit Configurations```, and ```Script parameters```.
-
 ### Full Transfer
 Use ```neural_style.py```. If ```initial``` is not specified, noise is used to begin the optimization. ```semantic-transfer``` has to be set to ```False```.
 
